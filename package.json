@@ -8,9 +8,9 @@
 	},
 	"description": "GitHub Action that compares two files, add tolerances, send notifications, etc",
 	"devDependencies": {
-		"@biomejs/biome": "2.6.8",
+		"@biomejs/biome": "2.6.9",
 		"@types/diff": "^8.0.0",
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.11",
 		"typescript": "^7.0.2"
 	},
 	"funding": {
